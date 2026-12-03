@@ -1,6 +1,6 @@
 ---
 # defaults file for astro
-astro_ver: 1.33.1
+astro_ver: 1.48.0
 astro_arch_map:
   386: 386
   aarch64: arm64
@@ -836,3 +836,287 @@ astro_checksums:
     linux_amd64: sha256:06b813585b91042fb92f9304da8118c40104706b11993c8ad7630fb3b96610c7
     # https://github.com/astronomer/astro-cli/releases/download/v1.33.1/astro_1.33.1_linux_arm64.tar.gz
     linux_arm64: sha256:5a8ab7a794590981c7b7c73a29399fcebaf0c5f0311b1df3495d29e6b7069344
+  # https://github.com/astronomer/astro-cli/releases/download/v1.33.2/astro_1.33.2_checksums.txt
+  '1.33.2':
+    # https://github.com/astronomer/astro-cli/releases/download/v1.33.2/astro_1.33.2_darwin_amd64.tar.gz
+    darwin_amd64: sha256:e109970bbe02b579121dd1d70566125b889ed8c1f46c88d4ebcd9b78ab2ac036
+    # https://github.com/astronomer/astro-cli/releases/download/v1.33.2/astro_1.33.2_darwin_arm64.tar.gz
+    darwin_arm64: sha256:3601f0f94cde02fe45babfb787986c78e1811b63cfc1a24c9329b8b30b00a333
+    # https://github.com/astronomer/astro-cli/releases/download/v1.33.2/astro_1.33.2_linux_386.tar.gz
+    linux_386: sha256:0b279faf5826866a57ac535e35e1c191344c35cf03454b594ff502a46818aadb
+    # https://github.com/astronomer/astro-cli/releases/download/v1.33.2/astro_1.33.2_linux_amd64.tar.gz
+    linux_amd64: sha256:d39cb83de7030f72e8c121e34286eecf6bf7c1d28bf444e10d0ba6c8f84afa45
+    # https://github.com/astronomer/astro-cli/releases/download/v1.33.2/astro_1.33.2_linux_arm64.tar.gz
+    linux_arm64: sha256:5ed6ae1c9b1b2743152904934035e6e40f4889f19fbe0a219194635f82ed160e
+  # https://github.com/astronomer/astro-cli/releases/download/v1.34.0/astro_1.34.0_checksums.txt
+  '1.34.0':
+    # https://github.com/astronomer/astro-cli/releases/download/v1.34.0/astro_1.34.0_darwin_amd64.tar.gz
+    darwin_amd64: sha256:9f7bbbe4f608d66199ca70b7e3d294bc4f591283a0a4767dea91a9df6bb5143d
+    # https://github.com/astronomer/astro-cli/releases/download/v1.34.0/astro_1.34.0_darwin_arm64.tar.gz
+    darwin_arm64: sha256:6933e3f5db3e4e71f3a170e9dbff1eb72e59fc0e8c713e149e552b25fa7f1122
+    # https://github.com/astronomer/astro-cli/releases/download/v1.34.0/astro_1.34.0_linux_386.tar.gz
+    linux_386: sha256:e08880fea8c4837a326c5a18f3669087e39be6d4e82b15414ba950f2ea9bc036
+    # https://github.com/astronomer/astro-cli/releases/download/v1.34.0/astro_1.34.0_linux_amd64.tar.gz
+    linux_amd64: sha256:040ccde91c451b67ee174823e818a889ea493dc50a4ed244e3cdea30ce581eff
+    # https://github.com/astronomer/astro-cli/releases/download/v1.34.0/astro_1.34.0_linux_arm64.tar.gz
+    linux_arm64: sha256:f6f717f6df20995bf3aaa7088b36b3a6a23466e2916aa9fc6e6caa4900bbc54c
+  # https://github.com/astronomer/astro-cli/releases/download/v1.34.1/astro_1.34.1_checksums.txt
+  '1.34.1':
+    # https://github.com/astronomer/astro-cli/releases/download/v1.34.1/astro_1.34.1_darwin_amd64.tar.gz
+    darwin_amd64: sha256:992960a528c0e4a1d21c4c404139542dd916287f40de3aa10000dbd3ec5614f0
+    # https://github.com/astronomer/astro-cli/releases/download/v1.34.1/astro_1.34.1_darwin_arm64.tar.gz
+    darwin_arm64: sha256:da59c112151cb8525c76e40ed3129f6d0faafe1ff64d350099ae87c0abaf63ba
+    # https://github.com/astronomer/astro-cli/releases/download/v1.34.1/astro_1.34.1_linux_386.tar.gz
+    linux_386: sha256:4f0159f424e21db2ce97874908a1b219a237b2882867f3e983e09547a04fd67c
+    # https://github.com/astronomer/astro-cli/releases/download/v1.34.1/astro_1.34.1_linux_amd64.tar.gz
+    linux_amd64: sha256:78470ca4c6c3afd2a2ec9ddfb860b7aeba41f00d34eea7b1c749effbb551b3a3
+    # https://github.com/astronomer/astro-cli/releases/download/v1.34.1/astro_1.34.1_linux_arm64.tar.gz
+    linux_arm64: sha256:3bcecad1df44922aac978a542b1f1086b58c7df8d24ef50fe30a8cb5ce96cfc0
+  # https://github.com/astronomer/astro-cli/releases/download/v1.35.1/astro_1.35.1_checksums.txt
+  '1.35.1':
+    # https://github.com/astronomer/astro-cli/releases/download/v1.35.1/astro_1.35.1_darwin_amd64.tar.gz
+    darwin_amd64: sha256:767e424884e89430b8ba093471c0dd87fa5bf9e1c1e83fb1b17f13d35e59e84b
+    # https://github.com/astronomer/astro-cli/releases/download/v1.35.1/astro_1.35.1_darwin_arm64.tar.gz
+    darwin_arm64: sha256:ad762b768ddee7db063d35d5aea5a23d011c941f12dbd795e34fc9f392921633
+    # https://github.com/astronomer/astro-cli/releases/download/v1.35.1/astro_1.35.1_linux_386.tar.gz
+    linux_386: sha256:48ecbf0d24bbefa4cd31e1d55e32b67d8bad6e3fcac926f8ebf3aa7c17f2c613
+    # https://github.com/astronomer/astro-cli/releases/download/v1.35.1/astro_1.35.1_linux_amd64.tar.gz
+    linux_amd64: sha256:26e2bc5e7c734d2079e816d9a466629c0a2efb734262b61931c24b975713b33a
+    # https://github.com/astronomer/astro-cli/releases/download/v1.35.1/astro_1.35.1_linux_arm64.tar.gz
+    linux_arm64: sha256:5590bba36e373fa9a0accc401cd35458af0b1dbea9fae88c8da1f5d715cf263e
+  # https://github.com/astronomer/astro-cli/releases/download/v1.36.0/astro_1.36.0_checksums.txt
+  '1.36.0':
+    # https://github.com/astronomer/astro-cli/releases/download/v1.36.0/astro_1.36.0_darwin_amd64.tar.gz
+    darwin_amd64: sha256:e3bb0a347a618744d80fdfa224375d2040dc44826bcca50c3dad706aa354ef56
+    # https://github.com/astronomer/astro-cli/releases/download/v1.36.0/astro_1.36.0_darwin_arm64.tar.gz
+    darwin_arm64: sha256:8a394a12f684f8c5a13d85a8fc245f655526be82f4e7b0c5071315e895e09d1a
+    # https://github.com/astronomer/astro-cli/releases/download/v1.36.0/astro_1.36.0_linux_386.tar.gz
+    linux_386: sha256:ac20a25789e23eb57e1c78a21f0e2de0acb0c5093f74a4bacef5f437a1b6858d
+    # https://github.com/astronomer/astro-cli/releases/download/v1.36.0/astro_1.36.0_linux_amd64.tar.gz
+    linux_amd64: sha256:b4e4f61968de0748f4f3c97dd34f42e8923e09fcd66b2f0d31768a07a8665fcd
+    # https://github.com/astronomer/astro-cli/releases/download/v1.36.0/astro_1.36.0_linux_arm64.tar.gz
+    linux_arm64: sha256:9b01a4d42622bd5b20e66ffc2f2c5d42e9a8a0e6b2980b53d913c0cc7ef998f9
+  # https://github.com/astronomer/astro-cli/releases/download/v1.37.0/astro_1.37.0_checksums.txt
+  '1.37.0':
+    # https://github.com/astronomer/astro-cli/releases/download/v1.37.0/astro_1.37.0_darwin_amd64.tar.gz
+    darwin_amd64: sha256:d9b79403ca409ce5bcedae300a37e05517b665abe69e21247a9f10f5ece16a93
+    # https://github.com/astronomer/astro-cli/releases/download/v1.37.0/astro_1.37.0_darwin_arm64.tar.gz
+    darwin_arm64: sha256:824da0e1fe8d88115951d1ac48fbaa2449a7451bdc64cdd586bb2280fc781106
+    # https://github.com/astronomer/astro-cli/releases/download/v1.37.0/astro_1.37.0_linux_386.tar.gz
+    linux_386: sha256:848a81977a4b446ae7bfe043bb2dec8630149f278b8cc93d512864198832e7dd
+    # https://github.com/astronomer/astro-cli/releases/download/v1.37.0/astro_1.37.0_linux_amd64.tar.gz
+    linux_amd64: sha256:cb8682972f5c8dd34436bd54ffafe65dd12766e6864b3c893413da092a983edd
+    # https://github.com/astronomer/astro-cli/releases/download/v1.37.0/astro_1.37.0_linux_arm64.tar.gz
+    linux_arm64: sha256:d7d49d2e4e2ef8f52aef041049e6100708783d04b9e94f00709e8bc0cda59bcf
+  # https://github.com/astronomer/astro-cli/releases/download/v1.38.0/astro_1.38.0_checksums.txt
+  '1.38.0':
+    # https://github.com/astronomer/astro-cli/releases/download/v1.38.0/astro_1.38.0_darwin_amd64.tar.gz
+    darwin_amd64: sha256:093e32570c8e40db0ea79c889c97e311d291e10de6a3fc3b1c591f556161bb0f
+    # https://github.com/astronomer/astro-cli/releases/download/v1.38.0/astro_1.38.0_darwin_arm64.tar.gz
+    darwin_arm64: sha256:2c1048dabd35a155ee2a6cf4db1913e2bcce1d99bc80852ac20cc13f102f34c1
+    # https://github.com/astronomer/astro-cli/releases/download/v1.38.0/astro_1.38.0_linux_386.tar.gz
+    linux_386: sha256:d7558c64df5fddbf4abc0849aeecb509f7c4e25e5cab935b1c398145538de703
+    # https://github.com/astronomer/astro-cli/releases/download/v1.38.0/astro_1.38.0_linux_amd64.tar.gz
+    linux_amd64: sha256:56a321c76157acb50268525dd5ee2bf699c1748f81f26e86652f2f002364c2ab
+    # https://github.com/astronomer/astro-cli/releases/download/v1.38.0/astro_1.38.0_linux_arm64.tar.gz
+    linux_arm64: sha256:9e3972cd3dff4d059b38dc59c71a08f739db1a6aafb9b542bd2ab90a64138bbd
+  # https://github.com/astronomer/astro-cli/releases/download/v1.38.1/astro_1.38.1_checksums.txt
+  '1.38.1':
+    # https://github.com/astronomer/astro-cli/releases/download/v1.38.1/astro_1.38.1_darwin_amd64.tar.gz
+    darwin_amd64: sha256:89711796dda92f94513763fe5b04b7da67cb7d57c17eb55fd2c337affd9ab671
+    # https://github.com/astronomer/astro-cli/releases/download/v1.38.1/astro_1.38.1_darwin_arm64.tar.gz
+    darwin_arm64: sha256:9a085bf21cac8590e335da279e7b89b2583413e88e8addc8858522c566be6515
+    # https://github.com/astronomer/astro-cli/releases/download/v1.38.1/astro_1.38.1_linux_386.tar.gz
+    linux_386: sha256:a1502aac16db7d73acf4e4f6d376ba805c7145ebcd45af2184b0b49df82cd5ed
+    # https://github.com/astronomer/astro-cli/releases/download/v1.38.1/astro_1.38.1_linux_amd64.tar.gz
+    linux_amd64: sha256:0d54dcf1ff67c60d4b6e18743cf6db085ffb386d70572123733935e1f56bdf19
+    # https://github.com/astronomer/astro-cli/releases/download/v1.38.1/astro_1.38.1_linux_arm64.tar.gz
+    linux_arm64: sha256:369d8a44eba9ac797515167d84ac076d47aad3979a846c285ff50dbd2385c5f5
+  # https://github.com/astronomer/astro-cli/releases/download/v1.39.0/astro_1.39.0_checksums.txt
+  '1.39.0':
+    # https://github.com/astronomer/astro-cli/releases/download/v1.39.0/astro_1.39.0_darwin_amd64.tar.gz
+    darwin_amd64: sha256:5188a8c85ee567ec2752a61b07b5f2b0b3b0d6f49cff945bb3e0143c1b70cc94
+    # https://github.com/astronomer/astro-cli/releases/download/v1.39.0/astro_1.39.0_darwin_arm64.tar.gz
+    darwin_arm64: sha256:29dcdce099cb30056bd899c6189da6c6cafbdae1249363141e7abc2cc47816c5
+    # https://github.com/astronomer/astro-cli/releases/download/v1.39.0/astro_1.39.0_linux_386.tar.gz
+    linux_386: sha256:d7377d6f174a879866dfda6e97070d27eb912f2dc78a5c63ce1f0a34326371f0
+    # https://github.com/astronomer/astro-cli/releases/download/v1.39.0/astro_1.39.0_linux_amd64.tar.gz
+    linux_amd64: sha256:27bf046c70f8d0da9b482ae4975dd2cbc2f4214d867a1dcf300e03646939a2b4
+    # https://github.com/astronomer/astro-cli/releases/download/v1.39.0/astro_1.39.0_linux_arm64.tar.gz
+    linux_arm64: sha256:e613c31bf1685af44060cf5e09c85c4e20f195d72d9660a6a19afcddc7c7a713
+  # https://github.com/astronomer/astro-cli/releases/download/v1.40.1/astro_1.40.1_checksums.txt
+  '1.40.1':
+    # https://github.com/astronomer/astro-cli/releases/download/v1.40.1/astro_1.40.1_darwin_amd64.tar.gz
+    darwin_amd64: sha256:9da0b5537d46cf2ce9e6787705c0018c0dd77f2411f5f7c471d92a1937aadff7
+    # https://github.com/astronomer/astro-cli/releases/download/v1.40.1/astro_1.40.1_darwin_arm64.tar.gz
+    darwin_arm64: sha256:78a845fd500c353a5ca811b57c5b51866da5061109c05bd658b3cd299922f74d
+    # https://github.com/astronomer/astro-cli/releases/download/v1.40.1/astro_1.40.1_linux_386.tar.gz
+    linux_386: sha256:458e157dffba44f57b5460f72b36e9ace83eb079711128004282f6a7ceeb3389
+    # https://github.com/astronomer/astro-cli/releases/download/v1.40.1/astro_1.40.1_linux_amd64.tar.gz
+    linux_amd64: sha256:92adb2d32357963f51c0577bc8210279189c3c5924faf86ce765c30fdef45156
+    # https://github.com/astronomer/astro-cli/releases/download/v1.40.1/astro_1.40.1_linux_arm64.tar.gz
+    linux_arm64: sha256:e20d5c3244b00783a3a46209c6bf621fdf8398452d5b72cfa760884a4166ba5f
+  # https://github.com/astronomer/astro-cli/releases/download/v1.41.0/astro_1.41.0_checksums.txt
+  '1.41.0':
+    # https://github.com/astronomer/astro-cli/releases/download/v1.41.0/astro_1.41.0_darwin_amd64.tar.gz
+    darwin_amd64: sha256:14de69dc256043ddf592b7a0ccbbf21f408ada1bbc3ef559f5a0f6ff9b0d8069
+    # https://github.com/astronomer/astro-cli/releases/download/v1.41.0/astro_1.41.0_darwin_arm64.tar.gz
+    darwin_arm64: sha256:b20c97241147f2e52a3279cf2b2db24c42d73218cd20ffe38353252e8073bf0d
+    # https://github.com/astronomer/astro-cli/releases/download/v1.41.0/astro_1.41.0_linux_386.tar.gz
+    linux_386: sha256:bca00c0f7493a7ba819cdc66c27a609dd749b498f29c5c55e3f494e8576e6e73
+    # https://github.com/astronomer/astro-cli/releases/download/v1.41.0/astro_1.41.0_linux_amd64.tar.gz
+    linux_amd64: sha256:d14bd43263610aebaae1012487bc5eaf4aeb4d0c49a37fc7eaf4f7a62f8ea153
+    # https://github.com/astronomer/astro-cli/releases/download/v1.41.0/astro_1.41.0_linux_arm64.tar.gz
+    linux_arm64: sha256:31b4a4f9aba966f7c68411145d45eb2b0c3a01556791122c3e4b1a053713c447
+  # https://github.com/astronomer/astro-cli/releases/download/v1.42.0/astro_1.42.0_checksums.txt
+  '1.42.0':
+    # https://github.com/astronomer/astro-cli/releases/download/v1.42.0/astro_1.42.0_darwin_amd64.tar.gz
+    darwin_amd64: sha256:9f906629b22a7d12882c3461a1f8c67b3c238c51f251269707d6b7706471ec52
+    # https://github.com/astronomer/astro-cli/releases/download/v1.42.0/astro_1.42.0_darwin_arm64.tar.gz
+    darwin_arm64: sha256:57d0d94f42c8c8b6ce659dc508b67a4ad284a0f59ac80c4508fca595f711131d
+    # https://github.com/astronomer/astro-cli/releases/download/v1.42.0/astro_1.42.0_linux_386.tar.gz
+    linux_386: sha256:dbcb92e7154139295bb0d122d8454d9fb1d4b6af63245bc676cb1cfe91804a82
+    # https://github.com/astronomer/astro-cli/releases/download/v1.42.0/astro_1.42.0_linux_amd64.tar.gz
+    linux_amd64: sha256:bf42a29eb2479b5fa7de8544953bdc868557967651f26a4ed6b64f9b9f710a8c
+    # https://github.com/astronomer/astro-cli/releases/download/v1.42.0/astro_1.42.0_linux_arm64.tar.gz
+    linux_arm64: sha256:a891c4853c2b44f944547e72a223c60978c07825c43ef3e249a9fb91e2770682
+  # https://github.com/astronomer/astro-cli/releases/download/v1.42.1/astro_1.42.1_checksums.txt
+  '1.42.1':
+    # https://github.com/astronomer/astro-cli/releases/download/v1.42.1/astro_1.42.1_darwin_amd64.tar.gz
+    darwin_amd64: sha256:5346b505c5bb63dbe96092cc385716cc3f0106519df3c8e49e6b647498c6366d
+    # https://github.com/astronomer/astro-cli/releases/download/v1.42.1/astro_1.42.1_darwin_arm64.tar.gz
+    darwin_arm64: sha256:87c25a9652b420f47c067a80671cdf48bfc6607f2dc13d198a6f75addc34c026
+    # https://github.com/astronomer/astro-cli/releases/download/v1.42.1/astro_1.42.1_linux_386.tar.gz
+    linux_386: sha256:4eed0c1f7874ceeac3715484fe1de52fc57e7e5da1cbdf4c809605c7091a8421
+    # https://github.com/astronomer/astro-cli/releases/download/v1.42.1/astro_1.42.1_linux_amd64.tar.gz
+    linux_amd64: sha256:79619cf506aa03b01f389f8c83e314d8bbab29db51350d95adf259bd102b1d5a
+    # https://github.com/astronomer/astro-cli/releases/download/v1.42.1/astro_1.42.1_linux_arm64.tar.gz
+    linux_arm64: sha256:ebd0eb3feab0c0264d6bd36961ce60d677b822e90feb68a6716e20a570ff2738
+  # https://github.com/astronomer/astro-cli/releases/download/v1.43.0/astro_1.43.0_checksums.txt
+  '1.43.0':
+    # https://github.com/astronomer/astro-cli/releases/download/v1.43.0/astro_1.43.0_darwin_amd64.tar.gz
+    darwin_amd64: sha256:ddd8bc8f26ccff95d4a1fab5c690c5b683e3c8e516b9bd2a743c236d38b71707
+    # https://github.com/astronomer/astro-cli/releases/download/v1.43.0/astro_1.43.0_darwin_arm64.tar.gz
+    darwin_arm64: sha256:69b1bc015c7eee263a8267145c87cd7b45fe96242ad8946016f00f745d2e53eb
+    # https://github.com/astronomer/astro-cli/releases/download/v1.43.0/astro_1.43.0_linux_386.tar.gz
+    linux_386: sha256:88c534a144af4a9f1d38b63f5ad7fa92252027048f10be9cb8a7eec72131b28a
+    # https://github.com/astronomer/astro-cli/releases/download/v1.43.0/astro_1.43.0_linux_amd64.tar.gz
+    linux_amd64: sha256:bfea7dbe66fb3bb5594ffe632902f89ddf5ed5bd94603f3a3403463de40164b5
+    # https://github.com/astronomer/astro-cli/releases/download/v1.43.0/astro_1.43.0_linux_arm64.tar.gz
+    linux_arm64: sha256:bb028608fe5ff9c3dd83cd368db6e69a862a23af7e99cf0c770f21227968d06e
+    # https://github.com/astronomer/astro-cli/releases/download/v1.43.0/astro_1.43.0_windows_amd64.zip
+    windows_amd64: sha256:e6eff0a9b1ec59730f6d8333a25d82c96ef8b2051b2d4bbd4ac2762c436f705b
+    # https://github.com/astronomer/astro-cli/releases/download/v1.43.0/astro_1.43.0_windows_arm64.zip
+    windows_arm64: sha256:b2059a473ba1383094cacedf49259c05cc1abd4e20c2df5f45d14f4ba1e3b8d9
+  # https://github.com/astronomer/astro-cli/releases/download/v1.43.1/astro_1.43.1_checksums.txt
+  '1.43.1':
+    # https://github.com/astronomer/astro-cli/releases/download/v1.43.1/astro_1.43.1_darwin_amd64.tar.gz
+    darwin_amd64: sha256:17ae8cf24c2a5c70ade16baf3142e8c872034f9a112c3fedb7611e881101d711
+    # https://github.com/astronomer/astro-cli/releases/download/v1.43.1/astro_1.43.1_darwin_arm64.tar.gz
+    darwin_arm64: sha256:25f8134e27540d9fc75ed42b94238c2e5f3696a630fe02845e514619596a7ee4
+    # https://github.com/astronomer/astro-cli/releases/download/v1.43.1/astro_1.43.1_linux_386.tar.gz
+    linux_386: sha256:c9da235fd00e44ff8aee251097df7ee7320e6e42cf44229128f888a3196374f9
+    # https://github.com/astronomer/astro-cli/releases/download/v1.43.1/astro_1.43.1_linux_amd64.tar.gz
+    linux_amd64: sha256:f154782463cea133a98d46515d005ca4f8869f049736a9f8733ebfcc61c50929
+    # https://github.com/astronomer/astro-cli/releases/download/v1.43.1/astro_1.43.1_linux_arm64.tar.gz
+    linux_arm64: sha256:47c04b193fe494b5c7a52745a1ca3735828c1786b4152978e6d3c8cd4d58e40d
+    # https://github.com/astronomer/astro-cli/releases/download/v1.43.1/astro_1.43.1_windows_amd64.zip
+    windows_amd64: sha256:bc7f575382c0be9cee8bb9b017042a399d71666f94f2e0f4cc940ce7deccb1b8
+    # https://github.com/astronomer/astro-cli/releases/download/v1.43.1/astro_1.43.1_windows_arm64.zip
+    windows_arm64: sha256:3e85408702a54bc082c0f5671b80a3f6cb27725d781d8317c429a8ae794f8602
+  # https://github.com/astronomer/astro-cli/releases/download/v1.44.0/astro_1.44.0_checksums.txt
+  '1.44.0':
+    # https://github.com/astronomer/astro-cli/releases/download/v1.44.0/astro_1.44.0_darwin_amd64.tar.gz
+    darwin_amd64: sha256:fb7dc8b12cc1bc0c2a2c75f175697c63c805b9a61793d4ffbfe948c52ce1dc21
+    # https://github.com/astronomer/astro-cli/releases/download/v1.44.0/astro_1.44.0_darwin_arm64.tar.gz
+    darwin_arm64: sha256:0f0db65caa413b70443b60db53ca02f2558409f0d4e35e19e43ba4948bb70ca9
+    # https://github.com/astronomer/astro-cli/releases/download/v1.44.0/astro_1.44.0_linux_386.tar.gz
+    linux_386: sha256:3fc412e3b6ba58a4bef596e207baaeb49335f0b73fe1aa864037b55608683d36
+    # https://github.com/astronomer/astro-cli/releases/download/v1.44.0/astro_1.44.0_linux_amd64.tar.gz
+    linux_amd64: sha256:93ece55776ad931a270d93f8d2fbcc5cf91157bd4423c72366b62ffaa72e6005
+    # https://github.com/astronomer/astro-cli/releases/download/v1.44.0/astro_1.44.0_linux_arm64.tar.gz
+    linux_arm64: sha256:314a1b5adcd64a13ab60bfbdc13f07899f00ccb983b0de27eddb259f16c60591
+    # https://github.com/astronomer/astro-cli/releases/download/v1.44.0/astro_1.44.0_windows_amd64.zip
+    windows_amd64: sha256:0ef15a72da99d59327b61a0fe6ae9a5afda7f5f4b478b0a3989f31f26e84d23e
+    # https://github.com/astronomer/astro-cli/releases/download/v1.44.0/astro_1.44.0_windows_arm64.zip
+    windows_arm64: sha256:63b4facea17149fb9815ae5d3dee4f53700e08efb0d09ca6bf425ae2a43db799
+  # https://github.com/astronomer/astro-cli/releases/download/v1.45.0/astro_1.45.0_checksums.txt
+  '1.45.0':
+    # https://github.com/astronomer/astro-cli/releases/download/v1.45.0/astro_1.45.0_darwin_amd64.tar.gz
+    darwin_amd64: sha256:1a580936d728bfbdcdaa56bfc738ef1ecaa65c80c9d3133620bbf1145a6ac852
+    # https://github.com/astronomer/astro-cli/releases/download/v1.45.0/astro_1.45.0_darwin_arm64.tar.gz
+    darwin_arm64: sha256:d566f8a5194ee631b212018baf8ac00ab8a4fe628c23ccd614878b8208221380
+    # https://github.com/astronomer/astro-cli/releases/download/v1.45.0/astro_1.45.0_linux_386.tar.gz
+    linux_386: sha256:d2a9926bbb25067454f3b81c74d9391119082b6ce9c00b109d8f8fe517ffefe6
+    # https://github.com/astronomer/astro-cli/releases/download/v1.45.0/astro_1.45.0_linux_amd64.tar.gz
+    linux_amd64: sha256:8455342dc97f061492a39306b8de5ccfe090080acff70db52d5244e0c1b52bec
+    # https://github.com/astronomer/astro-cli/releases/download/v1.45.0/astro_1.45.0_linux_arm64.tar.gz
+    linux_arm64: sha256:bdce34dbe739f294e0c13fb2ad2ccd530f37f3e95c7afb2519c226ade0a450b7
+    # https://github.com/astronomer/astro-cli/releases/download/v1.45.0/astro_1.45.0_windows_amd64.zip
+    windows_amd64: sha256:94c352171c96a250aa935903439b378640764adca1d1435faceb994b49938911
+    # https://github.com/astronomer/astro-cli/releases/download/v1.45.0/astro_1.45.0_windows_arm64.zip
+    windows_arm64: sha256:541dec63731e3227c0679e2c795971e738343f850e918a04c81dee97580add36
+  # https://github.com/astronomer/astro-cli/releases/download/v1.46.0/astro_1.46.0_checksums.txt
+  '1.46.0':
+    # https://github.com/astronomer/astro-cli/releases/download/v1.46.0/astro_1.46.0_darwin_amd64.tar.gz
+    darwin_amd64: sha256:e67c4fdd8c592e86cb42be5f3e096eda36cbe736d36c8838c68edb5f245d5d5f
+    # https://github.com/astronomer/astro-cli/releases/download/v1.46.0/astro_1.46.0_darwin_arm64.tar.gz
+    darwin_arm64: sha256:c3e34d3bfa5b7449aa2c37416b8aa6d90e9cf98da1a8bb51ccb438379056c62e
+    # https://github.com/astronomer/astro-cli/releases/download/v1.46.0/astro_1.46.0_linux_386.tar.gz
+    linux_386: sha256:ec715e3f4617ca67ddf2e4587479f49b41cda887037131925cf1e581d1a70507
+    # https://github.com/astronomer/astro-cli/releases/download/v1.46.0/astro_1.46.0_linux_amd64.tar.gz
+    linux_amd64: sha256:bf63dfbfc8373317d0aa0abdd6307f75c3890c0691483470c682054516f79dcf
+    # https://github.com/astronomer/astro-cli/releases/download/v1.46.0/astro_1.46.0_linux_arm64.tar.gz
+    linux_arm64: sha256:f69675aad852fc52e219217d28c066dc5a8e77eee457e1b5acfac1c615085be1
+    # https://github.com/astronomer/astro-cli/releases/download/v1.46.0/astro_1.46.0_windows_amd64.zip
+    windows_amd64: sha256:6844c24f6952f0f587745bd7a6c776dc5558c8f4f22dc50da32418eb01b4ab28
+    # https://github.com/astronomer/astro-cli/releases/download/v1.46.0/astro_1.46.0_windows_arm64.zip
+    windows_arm64: sha256:481a299ad83593350529ce48fa46fb8ea06b274338b376e37192bc8eb6f8d158
+  # https://github.com/astronomer/astro-cli/releases/download/v1.46.1/astro_1.46.1_checksums.txt
+  '1.46.1':
+    # https://github.com/astronomer/astro-cli/releases/download/v1.46.1/astro_1.46.1_darwin_amd64.tar.gz
+    darwin_amd64: sha256:87ef3011ec0af949487e0a426730525ca4bee4ee207423a7897242acc6a7cc12
+    # https://github.com/astronomer/astro-cli/releases/download/v1.46.1/astro_1.46.1_darwin_arm64.tar.gz
+    darwin_arm64: sha256:5c74ba2855a23bc6247fe273ba0d9213e0dfdd433a398c85417a399afacfaba8
+    # https://github.com/astronomer/astro-cli/releases/download/v1.46.1/astro_1.46.1_linux_386.tar.gz
+    linux_386: sha256:320bfcb1f0da0f70476d77fa7f78eb1dd092ef4d2c4dc5a97970706a8dbb14a6
+    # https://github.com/astronomer/astro-cli/releases/download/v1.46.1/astro_1.46.1_linux_amd64.tar.gz
+    linux_amd64: sha256:af9acb99f0019106904450e52c726ca474cc5f48d3b07af27a579e8f8535b17e
+    # https://github.com/astronomer/astro-cli/releases/download/v1.46.1/astro_1.46.1_linux_arm64.tar.gz
+    linux_arm64: sha256:9afb16af8a601b998b4574335b4ddb0658691a7314f1681785b336180582d2e5
+    # https://github.com/astronomer/astro-cli/releases/download/v1.46.1/astro_1.46.1_windows_amd64.zip
+    windows_amd64: sha256:daa554d2f30a68b6f73b509ec1c0a07307d062a8ed2ce2af179977b0afb94817
+    # https://github.com/astronomer/astro-cli/releases/download/v1.46.1/astro_1.46.1_windows_arm64.zip
+    windows_arm64: sha256:3f1645719e191c50293164ffed46aab04c3815edbf41060b97b0b57d9f62b9c5
+  # https://github.com/astronomer/astro-cli/releases/download/v1.47.0/astro_1.47.0_checksums.txt
+  '1.47.0':
+    # https://github.com/astronomer/astro-cli/releases/download/v1.47.0/astro_1.47.0_darwin_amd64.tar.gz
+    darwin_amd64: sha256:c308af013a2665bfce73eccb398a1704cb277249794296fd80ff24278eb59ee3
+    # https://github.com/astronomer/astro-cli/releases/download/v1.47.0/astro_1.47.0_darwin_arm64.tar.gz
+    darwin_arm64: sha256:61d78574820e1e6844842bdfb244ffd3375ddbb9ffc52e7e56317ef4c6b66ef2
+    # https://github.com/astronomer/astro-cli/releases/download/v1.47.0/astro_1.47.0_linux_386.tar.gz
+    linux_386: sha256:b6e12d76060197c206982653be1ebdb7f7c447134aa6c8a734e2b3cecf93385e
+    # https://github.com/astronomer/astro-cli/releases/download/v1.47.0/astro_1.47.0_linux_amd64.tar.gz
+    linux_amd64: sha256:7e843ed4c2d8958db1499db448961bde99197f2204c8e1a30e401d992cf7f755
+    # https://github.com/astronomer/astro-cli/releases/download/v1.47.0/astro_1.47.0_linux_arm64.tar.gz
+    linux_arm64: sha256:6868b035cfe7aa0f7af5cbf534ac2572b2acee0150c2a49992e34bdad5c03e24
+    # https://github.com/astronomer/astro-cli/releases/download/v1.47.0/astro_1.47.0_windows_amd64.zip
+    windows_amd64: sha256:ad7aff530a4f0d539a353bc8972b08496bf4f8641bb8fcad8e310e113bd58a87
+    # https://github.com/astronomer/astro-cli/releases/download/v1.47.0/astro_1.47.0_windows_arm64.zip
+    windows_arm64: sha256:b3c4d1ebf96a6f3a6699339384b543b488e0e35acb582ae334a8ff082f606da9
+  # https://github.com/astronomer/astro-cli/releases/download/v1.48.0/astro_1.48.0_checksums.txt
+  '1.48.0':
+    # https://github.com/astronomer/astro-cli/releases/download/v1.48.0/astro_1.48.0_darwin_amd64.tar.gz
+    darwin_amd64: sha256:56ceae9d8eb1a9cba6ee6d94e40ffeceaace5bf7c1d371eb56fcf331adbdb588
+    # https://github.com/astronomer/astro-cli/releases/download/v1.48.0/astro_1.48.0_darwin_arm64.tar.gz
+    darwin_arm64: sha256:70d92565ebf2a57f6c41a5c8e70e95c1e424933d89b09226f4ba9d9bf5ee9fbc
+    # https://github.com/astronomer/astro-cli/releases/download/v1.48.0/astro_1.48.0_linux_386.tar.gz
+    linux_386: sha256:0cb788dfaa6d24ca8ff8b76b796f310942b0c27feeb53df9b959be1bd19d684a
+    # https://github.com/astronomer/astro-cli/releases/download/v1.48.0/astro_1.48.0_linux_amd64.tar.gz
+    linux_amd64: sha256:39a9a88b5346ee3cb139cf848fe1ec38a63766d1f38281aac62c0f5eb64c69b0
+    # https://github.com/astronomer/astro-cli/releases/download/v1.48.0/astro_1.48.0_linux_arm64.tar.gz
+    linux_arm64: sha256:ddaed0b078e20e3c72e089c46d8d95564f4855a83385cb65b02a0018e2328cce
+    # https://github.com/astronomer/astro-cli/releases/download/v1.48.0/astro_1.48.0_windows_amd64.zip
+    windows_amd64: sha256:a8f9210d7381bdbb7dac21f80f4a099a48b4b5e0ba2a279fe1beb3bfb4cab151
+    # https://github.com/astronomer/astro-cli/releases/download/v1.48.0/astro_1.48.0_windows_arm64.zip
+    windows_arm64: sha256:5767b4faa398b50c388f0ee07265e836df7826b9d11a55c064654e03ce8cd826
