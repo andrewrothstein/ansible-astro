@@ -58,6 +58,6 @@ dl_ver() {
     dl "$ver" "$lchecksums" windows arm64 zip optional
 }
 
-for v in "${@:-1.48.0}"; do
+for v in "${@:-1.48.1}"; do
     dl_ver "$v"
 done
