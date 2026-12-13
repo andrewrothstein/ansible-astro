@@ -1,6 +1,6 @@
 ---
 # defaults file for astro
-astro_ver: 1.48.0
+astro_ver: 1.48.1
 astro_arch_map:
   386: 386
   aarch64: arm64
@@ -1120,3 +1120,19 @@ astro_checksums:
     windows_amd64: sha256:a8f9210d7381bdbb7dac21f80f4a099a48b4b5e0ba2a279fe1beb3bfb4cab151
     # https://github.com/astronomer/astro-cli/releases/download/v1.48.0/astro_1.48.0_windows_arm64.zip
     windows_arm64: sha256:5767b4faa398b50c388f0ee07265e836df7826b9d11a55c064654e03ce8cd826
+  # https://github.com/astronomer/astro-cli/releases/download/v1.48.1/astro_1.48.1_checksums.txt
+  '1.48.1':
+    # https://github.com/astronomer/astro-cli/releases/download/v1.48.1/astro_1.48.1_darwin_amd64.tar.gz
+    darwin_amd64: sha256:624e36d7933a4f9af19d1d3cd53e2d22913f2466a45d4d78e7e2dcf8b82f84f1
+    # https://github.com/astronomer/astro-cli/releases/download/v1.48.1/astro_1.48.1_darwin_arm64.tar.gz
+    darwin_arm64: sha256:d3ea43cd983929b1d628ded223d52b0be17dd90a57505514edf01203983394e2
+    # https://github.com/astronomer/astro-cli/releases/download/v1.48.1/astro_1.48.1_linux_386.tar.gz
+    linux_386: sha256:d9cf06b7774449bd0efd23fb0162b1339165ec900bb6107c0f8c06d697c10ece
+    # https://github.com/astronomer/astro-cli/releases/download/v1.48.1/astro_1.48.1_linux_amd64.tar.gz
+    linux_amd64: sha256:6f6317c7eaf56b94992bbbe77b2e0024f5f0d9bf2615cd907bbbc49b4da1d4f5
+    # https://github.com/astronomer/astro-cli/releases/download/v1.48.1/astro_1.48.1_linux_arm64.tar.gz
+    linux_arm64: sha256:f9c2ab79a88d4cfae55f2ab6c50ad3374d7173d3497f4c96f0f7adaa0f621104
+    # https://github.com/astronomer/astro-cli/releases/download/v1.48.1/astro_1.48.1_windows_amd64.zip
+    windows_amd64: sha256:94fbc816e17c97c08ead875828c1d719f8e9c10c1c62ced6e60e1fa18dffa611
+    # https://github.com/astronomer/astro-cli/releases/download/v1.48.1/astro_1.48.1_windows_arm64.zip
+    windows_arm64: sha256:fc7de06859a354a31fa04b6b2edd1aacfe7a02e312fb80adb7ad18e6b1592f40
